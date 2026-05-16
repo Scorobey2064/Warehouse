@@ -1,0 +1,22 @@
+Проверка в среде ChatGPT
+
+1. Попытка проверить .NET SDK:
+   dotnet --info
+   Результат: dotnet: command not found.
+
+2. Попытка установить SDK через apt:
+   apt-get update
+   Результат: команда не смогла получить репозитории Debian, сеть/DNS в контейнере недоступны.
+
+3. Попытка получить официальный dotnet-install.sh:
+   https://dot.net/v1/dotnet-install.sh
+   Результат: Temporary failure in name resolution.
+
+4. Особенность проекта:
+   WarehouseApp — WPF-приложение. WPF запускается только на Windows.
+   На Linux можно проверить только сборку/тесты при установленном .NET SDK, но окно приложения здесь не запустится.
+
+5. Что добавлено:
+   - build-test-run.bat — запуск восстановления, сборки, тестов и WPF-приложения на Windows;
+   - build-test-run.ps1 — то же для PowerShell;
+   - EnableWindowsTargeting=true в WarehouseApp.csproj, чтобы Windows-targeted проект корректнее собирался в разных средах.

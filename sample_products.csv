@@ -1,0 +1,3 @@
+article;name;unit;price;category;manufacturer;supplier;discount_percent;stock_quantity;description;photo_path
+CSV-001;Клавиатура;шт.;1490;Электроника;Xiaomi;ООО ТехПоставка;5;25;Мембранная клавиатура;
+CSV-002;Ручка синяя;шт.;35;Канцелярия;Комус;ООО Офис-Снаб;0;200;Офисная ручка;

@@ -1,0 +1,25 @@
+<Window x:Class="WarehouseApp.Dialogs.WarehouseDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Склад" Height="260" Width="520"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <TextBlock Text="Наименование склада" />
+        <TextBox x:Name="NameBox" Grid.Row="1" />
+        <TextBlock Grid.Row="2" Text="Адрес" />
+        <TextBox x:Name="AddressBox" Grid.Row="3" />
+        <TextBlock x:Name="ErrorText" Grid.Row="4" Foreground="#FF7070" />
+        <StackPanel Grid.Row="5" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Click="Ok_Click" />
+            <Button Content="Отмена" Click="Cancel_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
